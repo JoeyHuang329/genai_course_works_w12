@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<!-- M2 學習圖卡母版 1080×1350｜內文 26／小標 39／標題 58.5／主標 88.4／footer 20.8｜行距 = 字級 × 1.5 -->
+<!-- 格線：外邊距 64.8（短邊 6%）｜內容寬 950.4｜12 欄，欄寬 57.20，欄間距 24｜第 i 欄起點 x = 64.8 + (i−1)×81.20 -->
+<style>
+.t{font-family:"Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;}
+.m{font-family:"JetBrains Mono", "Consolas", monospace;}
+/* 題目色：換題時只改下面 4 行的色碼（A #6C4CE0｜B #E07A1F｜C #1F9E89｜D #D6336C｜E #2F7DD1） */
+.tc-fill{fill:#6C4CE0;}
+.tc-stroke{stroke:#6C4CE0;}
+.tc-tint{fill:#6C4CE0;fill-opacity:0.12;}
+.tc-text{fill:#6C4CE0;}
+</style>
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#D9D3C3"/></pattern></defs>
+<rect width="1080" height="1350" fill="#F7F4EC"/>
+<rect width="1080" height="1350" fill="url(#dots)"/>
+<g id="guides" display="none" fill="none" stroke="#5B6577" stroke-width="1.5" stroke-dasharray="6 4">
+<rect x="64.8" y="64.8" width="950.4" height="1220.4"/>
+<rect x="64.8" y="64.8" width="57.20" height="1220.4"/>
+<rect x="146" y="64.8" width="57.20" height="1220.4"/>
+<rect x="227.2" y="64.8" width="57.20" height="1220.4"/>
+<rect x="308.4" y="64.8" width="57.20" height="1220.4"/>
+<rect x="389.6" y="64.8" width="57.20" height="1220.4"/>
+<rect x="470.8" y="64.8" width="57.20" height="1220.4"/>
+<rect x="552" y="64.8" width="57.20" height="1220.4"/>
+<rect x="633.2" y="64.8" width="57.20" height="1220.4"/>
+<rect x="714.4" y="64.8" width="57.20" height="1220.4"/>
+<rect x="795.6" y="64.8" width="57.20" height="1220.4"/>
+<rect x="876.8" y="64.8" width="57.20" height="1220.4"/>
+<rect x="958" y="64.8" width="57.20" height="1220.4"/>
+</g>
+<!-- ━━ 1. 題號＋題名（header：64.8 → 210.3）━━ -->
+<!-- 題號徽章（切角晶片）｜x=64.8 y=64.8 138.4×138.4｜欄 1–2｜字母字級 88.4（主標）｜把 X 換成題號字母 -->
+<path d="M72.8,64.8 H168.6 L203.2,99.4 V195.2 A8,8 0 0 1 195.2,203.2 H72.8 A8,8 0 0 1 64.8,195.2 V72.8 A8,8 0 0 1 72.8,64.8 Z" class="tc-fill"/>
+<text class="t" x="134" y="165.8" font-size="88.4" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="138.4">X</text>
+<!-- 賽制標籤膠囊（國際賽／推廣題）｜x=227.2 y=64.8 120×40｜文字最多約 3 全形字；寬度可依文字調整 = 文字寬 + 左右內距 -->
+<rect x="227.2" y="64.8" width="120" height="40" rx="20" fill="none" stroke="#1B2433" stroke-width="2.5"/>
+<text class="t" x="287.2" y="94.2" font-size="26" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="112">{{賽制}}</text>
+<!-- 公司名稱（右上，靠右對齊）｜x=1015.2 top=64.8｜最大寬度 300.8px｜字級 26 行距 40｜每行約 11 全形字 / 21 半形｜最多 1 行（共約 11 全形字） -->
+<text class="t" x="1015.2" y="94.2" font-size="26" fill="#5B6577" text-anchor="end" data-maxw="300.8"><tspan x="1015.2" dy="0">{{公司}}</tspan></text>
+<!-- 中文題名（欄 3–12）｜x=227.2 top=112.8｜最大寬度 788px｜字級 39 行距 58.5｜每行約 20 全形字 / 36 半形｜最多 1 行（共約 20 全形字） -->
+<text class="t" x="227.2" y="156.1" font-size="39" fill="#1B2433" font-weight="700" data-maxw="788"><tspan x="227.2" dy="0">{{中文題名}}</tspan></text>
+<!-- 英文題名（小字）｜x=227.2 top=171.3｜最大寬度 788px｜字級 26 行距 39｜每行約 30 全形字 / 55 半形｜最多 1 行（共約 30 全形字） -->
+<text class="t" x="227.2" y="200.2" font-size="26" fill="#5B6577" data-maxw="788"><tspan x="227.2" dy="0">{{English Title}}</tspan></text>
+<!-- ━━ 2. 一句話問題（題目色淺底框）━━ -->
+<rect x="64.8" y="226.3" width="950.4" height="110" rx="8" class="tc-tint"/>
+<!-- 一句話問題｜x=88.8 top=242.3｜最大寬度 902.4px｜字級 26 行距 39｜每行約 34 全形字 / 63 半形｜最多 2 行（共約 68 全形字） -->
+<text class="t" x="88.8" y="271.2" font-size="26" fill="#1B2433" data-maxw="902.4"><tspan x="88.8" dy="0">{{一句話問題·第1行}}</tspan><tspan x="88.8" dy="39">{{一句話問題·第2行}}</tspan></text>
+<!-- ━━ 3. 輸入／輸出（左：meta_X 槽位；右：兩個條列區）━━ -->
+<!-- 素材槽位 assets/meta_{{X}}.png｜x=64.8 y=352.3 300.8×300.8 -->
+<rect x="64.8" y="352.3" width="300.8" height="300.8" rx="8" fill="none" stroke="#D9D3C3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="m" x="215.2" y="510.2" font-size="20.8" fill="#5B6577" text-anchor="middle" data-maxw="284.8">meta_{{X}}.png</text>
+<image href="assets/meta_{{X}}.png" x="64.8" y="352.3" width="300.8" height="300.8" preserveAspectRatio="xMidYMid meet"/>
+<!-- 條列規則：圓點 r=4 在 x=497.6；文字 x=511.6；項目換行時續行不加圓點、x 不變。輸入＋輸出合計最多 7 行，預設輸入 4 行、輸出 3 行；輸入若需 5 行，輸出標籤與內容整組下移 39px、輸出最多 2 行 -->
+<rect x="389.6" y="354.8" width="84" height="34" rx="17" fill="#1B2433"/>
+<text class="t" x="431.6" y="381.2" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="76">輸入</text>
+<circle cx="497.6" cy="371.8" r="4" class="tc-fill"/>
+<circle cx="497.6" cy="410.8" r="4" class="tc-fill"/>
+<circle cx="497.6" cy="449.8" r="4" class="tc-fill"/>
+<circle cx="497.6" cy="488.8" r="4" class="tc-fill"/>
+<!-- 輸入條列｜x=511.6 top=352.3｜最大寬度 503.6px｜字級 26 行距 39｜每行約 19 全形字 / 35 半形｜最多 4 行（共約 76 全形字） -->
+<text class="t" x="511.6" y="381.2" font-size="26" fill="#1B2433" data-maxw="503.6"><tspan x="511.6" dy="0">{{輸入1}}</tspan><tspan x="511.6" dy="39">{{輸入2}}</tspan><tspan x="511.6" dy="39">{{輸入3}}</tspan><tspan x="511.6" dy="39">{{輸入4}}</tspan></text>
+<rect x="389.6" y="522.8" width="84" height="34" rx="17" fill="#1B2433"/>
+<text class="t" x="431.6" y="549.2" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="76">輸出</text>
+<circle cx="497.6" cy="539.8" r="4" class="tc-fill"/>
+<circle cx="497.6" cy="578.8" r="4" class="tc-fill"/>
+<circle cx="497.6" cy="617.8" r="4" class="tc-fill"/>
+<!-- 輸出條列｜x=511.6 top=520.3｜最大寬度 503.6px｜字級 26 行距 39｜每行約 19 全形字 / 35 半形｜最多 3 行（共約 57 全形字） -->
+<text class="t" x="511.6" y="549.2" font-size="26" fill="#1B2433" data-maxw="503.6"><tspan x="511.6" dy="0">{{輸出1}}</tspan><tspan x="511.6" dy="39">{{輸出2}}</tspan><tspan x="511.6" dy="39">{{輸出3}}</tspan></text>
+<!-- ━━ 4. 關鍵限制（全寬條列）━━ -->
+<path d="M64.8,681.1 H81.6 L88.8,688.3 V705.1 H64.8 Z" class="tc-fill"/>
+<text class="t" x="100.8" y="707.1" font-size="39" fill="#1B2433" font-weight="700" data-maxw="300"><tspan x="100.8" dy="0">關鍵限制</tspan></text>
+<circle cx="72.8" cy="740.6" r="4" class="tc-fill"/>
+<circle cx="72.8" cy="779.6" r="4" class="tc-fill"/>
+<circle cx="72.8" cy="818.6" r="4" class="tc-fill"/>
+<circle cx="72.8" cy="857.6" r="4" class="tc-fill"/>
+<!-- 關鍵限制條列（最多 4 行，續行不加圓點）｜x=86.8 top=721.1｜最大寬度 928.4px｜字級 26 行距 39｜每行約 35 全形字 / 64 半形｜最多 4 行（共約 140 全形字） -->
+<text class="t" x="86.8" y="750" font-size="26" fill="#1B2433" data-maxw="928.4"><tspan x="86.8" dy="0">{{限制1}}</tspan><tspan x="86.8" dy="39">{{限制2}}</tspan><tspan x="86.8" dy="39">{{限制3}}</tspan><tspan x="86.8" dy="39">{{限制4}}</tspan></text>
+<!-- ━━ 5. 評分（欄 4–12；等寬字公式＋說明放在同一個淺色底框）━━ -->
+<path d="M308.4,905.1 H325.2 L332.4,912.3 V929.1 H308.4 Z" class="tc-fill"/>
+<text class="t" x="344.4" y="931.1" font-size="39" fill="#1B2433" font-weight="700" data-maxw="300"><tspan x="344.4" dy="0">評分</tspan></text>
+<rect x="308.4" y="945.1" width="706.8" height="301" rx="8" class="tc-tint"/>
+<!-- 評分框規則：公式行用 class="m"（等寬），說明行用 class="t"；兩種行可混排，行距一律 39。公式太長時只在頂層運算子（= + − × /）前斷行，續行縮排 2 個等寬字元 -->
+<circle cx="328.4" cy="978.6" r="4" class="tc-fill"/>
+<!-- 評分·公式行（等寬）｜x=342.4 top=959.1｜最大寬度 656.8px｜字級 26 行距 39｜每行約 25 全形字 / 42 等寬字元｜最多 2 行（共約 50 全形字） -->
+<text class="m" x="342.4" y="988" font-size="26" fill="#1B2433" data-maxw="656.8"><tspan x="342.4" dy="0">{{公式·第1行}}</tspan><tspan x="342.4" dy="39">{{公式·第2行}}</tspan></text>
+<circle cx="328.4" cy="1056.6" r="4" class="tc-fill"/>
+<circle cx="328.4" cy="1095.6" r="4" class="tc-fill"/>
+<circle cx="328.4" cy="1134.6" r="4" class="tc-fill"/>
+<circle cx="328.4" cy="1173.6" r="4" class="tc-fill"/>
+<circle cx="328.4" cy="1212.6" r="4" class="tc-fill"/>
+<!-- 評分·說明行｜x=342.4 top=1037.1｜最大寬度 656.8px｜字級 26 行距 39｜每行約 25 全形字 / 45 半形｜最多 5 行（共約 125 全形字） -->
+<text class="t" x="342.4" y="1066" font-size="26" fill="#1B2433" data-maxw="656.8"><tspan x="342.4" dy="0">{{評分說明1}}</tspan><tspan x="342.4" dy="39">{{評分說明2}}</tspan><tspan x="342.4" dy="39">{{評分說明3}}</tspan><tspan x="342.4" dy="39">{{評分說明4}}</tspan><tspan x="342.4" dy="39">{{評分說明5}}</tspan></text>
+<!-- ━━ 6. 閘閘提示（左下：對話框在上、gate 在下）━━ -->
+<!-- 對話框｜x=64.8 y=893.1 219.6×180｜上緣 6px 題目色名牌｜直角尖朝下指向閘閘 -->
+<clipPath id="bubbleClip"><path d="M72.8,893.1 H276.4 A8,8 0 0 1 284.4,901.1 V1065.1 A8,8 0 0 1 276.4,1073.1 H154.8 L134.8,1089.1 L134.8,1073.1 H72.8 A8,8 0 0 1 64.8,1065.1 V901.1 A8,8 0 0 1 72.8,893.1 Z"/></clipPath>
+<path d="M72.8,893.1 H276.4 A8,8 0 0 1 284.4,901.1 V1065.1 A8,8 0 0 1 276.4,1073.1 H154.8 L134.8,1089.1 L134.8,1073.1 H72.8 A8,8 0 0 1 64.8,1065.1 V901.1 A8,8 0 0 1 72.8,893.1 Z" fill="#F7F4EC"/>
+<rect x="64.8" y="893.1" width="219.6" height="6" class="tc-fill" clip-path="url(#bubbleClip)"/>
+<path d="M72.8,893.1 H276.4 A8,8 0 0 1 284.4,901.1 V1065.1 A8,8 0 0 1 276.4,1073.1 H154.8 L134.8,1089.1 L134.8,1073.1 H72.8 A8,8 0 0 1 64.8,1065.1 V901.1 A8,8 0 0 1 72.8,893.1 Z" fill="none" stroke="#1B2433" stroke-width="2.5" stroke-linejoin="round"/>
+<!-- 閘閘對話｜x=76.8 top=909.1｜最大寬度 195.6px｜字級 26 行距 39｜每行約 7 全形字 / 13 半形｜最多 4 行（共約 28 全形字） -->
+<text class="t" x="76.8" y="938" font-size="26" fill="#1B2433" data-maxw="195.6"><tspan x="76.8" dy="0">{{對話·1}}</tspan><tspan x="76.8" dy="39">{{對話·2}}</tspan><tspan x="76.8" dy="39">{{對話·3}}</tspan><tspan x="76.8" dy="39">{{對話·4}}</tspan></text>
+<!-- 素材槽位 assets/{{gate_pose}}.png｜x=64.8 y=1085.2 200×200 -->
+<rect x="64.8" y="1085.2" width="200" height="200" rx="8" fill="none" stroke="#D9D3C3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="m" x="164.8" y="1191.7" font-size="18" fill="#5B6577" text-anchor="middle" data-maxw="184">{{gate_pose}}.png</text>
+<image href="assets/{{gate_pose}}.png" x="64.8" y="1085.2" width="200" height="200" preserveAspectRatio="xMidYMid meet"/>
+<!-- ━━ 7. footer（欄 4–12，避開左下的閘閘）━━ -->
+<!-- footer｜x=308.4 baseline=1285.2｜字級 20.8（內文 0.8 倍）｜最大寬度 706.8px -->
+<text class="t" x="308.4" y="1285.2" font-size="20.8" fill="#5B6577" data-maxw="706.8">ICCAD 2026 CAD Contest · Problem {{X}} · 資料來源：官方題目說明</text>
+</svg>

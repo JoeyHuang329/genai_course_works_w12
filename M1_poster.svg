@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="1684" viewBox="0 0 1190 1684">
+<!-- M1 總覽海報母版 1190×1684｜內文 22／小標 33／標題 49.5／主標 74.8／footer 17.6｜行距 = 字級 × 1.5 -->
+<!-- 格線：外邊距 71.4（短邊 6%）｜內容寬 1047.2｜12 欄，欄寬 65.27，欄間距 24｜第 i 欄起點 x = 71.4 + (i−1)×89.27 -->
+<style>
+.t{font-family:"Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;}
+.m{font-family:"JetBrains Mono", "Consolas", monospace;}
+</style>
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#D9D3C3"/></pattern></defs>
+<rect width="1190" height="1684" fill="#F7F4EC"/>
+<rect width="1190" height="1684" fill="url(#dots)"/>
+<g id="guides" display="none" fill="none" stroke="#5B6577" stroke-width="1.5" stroke-dasharray="6 4">
+<rect x="71.4" y="71.4" width="1047.2" height="1541.2"/>
+<rect x="71.4" y="71.4" width="65.27" height="1541.2"/>
+<rect x="160.7" y="71.4" width="65.27" height="1541.2"/>
+<rect x="249.9" y="71.4" width="65.27" height="1541.2"/>
+<rect x="339.2" y="71.4" width="65.27" height="1541.2"/>
+<rect x="428.5" y="71.4" width="65.27" height="1541.2"/>
+<rect x="517.7" y="71.4" width="65.27" height="1541.2"/>
+<rect x="607" y="71.4" width="65.27" height="1541.2"/>
+<rect x="696.3" y="71.4" width="65.27" height="1541.2"/>
+<rect x="785.5" y="71.4" width="65.27" height="1541.2"/>
+<rect x="874.8" y="71.4" width="65.27" height="1541.2"/>
+<rect x="964.1" y="71.4" width="65.27" height="1541.2"/>
+<rect x="1053.3" y="71.4" width="65.27" height="1541.2"/>
+</g>
+<!-- ━━ 標題列（71.4 → 345.3）━━ -->
+<!-- 主標（2 行，第 1 行全寬）｜x=71.4 top=71.4｜最大寬度 1047.2px｜字級 74.8 行距 112.2｜每行約 14 全形字 / 25 半形｜最多 1 行（共約 14 全形字） -->
+<text class="t" x="71.4" y="154.4" font-size="74.8" fill="#1B2433" font-weight="700" data-maxw="1047.2"><tspan x="71.4" dy="0">{{主標·第1行}}</tspan></text>
+<!-- 主標第 2 行（右側留給 meta_chip）｜x=71.4 top=183.6｜最大寬度 868.7px｜字級 74.8 行距 112.2｜每行約 11 全形字 / 21 半形｜最多 1 行（共約 11 全形字） -->
+<text class="t" x="71.4" y="266.6" font-size="74.8" fill="#1B2433" font-weight="700" data-maxw="868.7"><tspan x="71.4" dy="0">{{主標·第2行}}</tspan></text>
+<!-- 素材槽位 assets/meta_chip.png｜x=1006.4 y=183.6 112.2×112.2 -->
+<rect x="1006.4" y="183.6" width="112.2" height="112.2" rx="8" fill="none" stroke="#D9D3C3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="m" x="1062.5" y="244.1" font-size="12.3" fill="#5B6577" text-anchor="middle" data-maxw="96.2">meta_chip.png</text>
+<image href="assets/meta_chip.png" x="1006.4" y="183.6" width="112.2" height="112.2" preserveAspectRatio="xMidYMid meet"/>
+<!-- 副標（小標字級）｜x=71.4 top=295.8｜最大寬度 1047.2px｜字級 33 行距 49.5｜每行約 31 全形字 / 57 半形｜最多 1 行（共約 31 全形字） -->
+<text class="t" x="71.4" y="332.4" font-size="33" fill="#5B6577" data-maxw="1047.2"><tspan x="71.4" dy="0">{{副標}}</tspan></text>
+<line x1="71.4" y1="361.3" x2="1118.6" y2="361.3" stroke="#D9D3C3" stroke-width="1.5"/>
+<!-- ━━ Problem A 區塊｜y=377.3 高 182.9｜欄 1–12｜題目色 #6C4CE0 只用在本區塊 ━━ -->
+<rect x="71.4" y="377.3" width="1047.2" height="182.9" rx="8" fill="#F7F4EC" stroke="#6C4CE0" stroke-width="2.5"/>
+<path d="M95.4,387.3 H120.4 L131.4,398.3 V423.3 A8,8 0 0 1 123.4,431.3 H95.4 A8,8 0 0 1 87.4,423.3 V395.3 A8,8 0 0 1 95.4,387.3 Z" fill="#6C4CE0"/>
+<text class="t" x="109.4" y="421.2" font-size="33" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="44">A</text>
+<rect x="143.4" y="393.3" width="88" height="32" rx="16" fill="none" stroke="#1B2433" stroke-width="2.5"/>
+<text class="t" x="187.4" y="417.2" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="80">國際賽</text>
+<!-- A 題名｜x=243.4 top=387.3｜最大寬度 696.7px｜字級 33 行距 44｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="243.4" y="421.2" font-size="33" fill="#1B2433" font-weight="700" data-maxw="696.7"><tspan x="243.4" dy="0">{{A 題名}}</tspan></text>
+<!-- A 公司（靠右）｜x=1102.6 top=387.3｜最大寬度 138px｜字級 22 行距 44｜每行約 6 全形字 / 11 半形｜最多 1 行（共約 6 全形字） -->
+<text class="t" x="1102.6" y="417.2" font-size="22" fill="#5B6577" text-anchor="end" data-maxw="138"><tspan x="1102.6" dy="0">{{公司}}</tspan></text>
+<!-- 素材槽位 assets/meta_A.png｜x=990.6 y=437.3 112×112 -->
+<rect x="990.6" y="437.3" width="112" height="112" rx="8" fill="none" stroke="#D9D3C3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="m" x="1046.6" y="499.1" font-size="16" fill="#5B6577" text-anchor="middle" data-maxw="96">meta_A.png</text>
+<image href="assets/meta_A.png" x="990.6" y="437.3" width="112" height="112" preserveAspectRatio="xMidYMid meet"/>
+<text class="t" x="93.4" y="464" font-size="22" font-weight="700" fill="#6C4CE0" text-anchor="middle" data-maxw="22">1</text>
+<!-- A 第 1 句（1 行）｜x=113.4 top=437.3｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="464" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{A 第1句}}</tspan></text>
+<text class="t" x="93.4" y="501.7" font-size="22" font-weight="700" fill="#6C4CE0" text-anchor="middle" data-maxw="22">2</text>
+<!-- A 第 2 句（1 行）｜x=113.4 top=474.9｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="501.7" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{A 第2句}}</tspan></text>
+<text class="t" x="93.4" y="539.3" font-size="22" font-weight="700" fill="#6C4CE0" text-anchor="middle" data-maxw="22">3</text>
+<!-- A 第 3 句（1 行）｜x=113.4 top=512.6｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="539.3" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{A 第3句}}</tspan></text>
+<!-- A【做什麼】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="440.1" width="162.5" height="32" rx="16" fill="#6C4CE0"/>
+<text class="t" x="688.3" y="464" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="146.5">{{做什麼1}}</text>
+</g>
+<g>
+<rect x="777.5" y="440.1" width="162.5" height="32" rx="16" fill="#6C4CE0"/>
+<text class="t" x="858.8" y="464" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="146.5">{{做什麼2}}</text>
+</g>
+<!-- A【用什麼】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="477.8" width="162.5" height="32" rx="16" fill="none" stroke="#6C4CE0" stroke-width="2.5"/>
+<text class="t" x="688.3" y="501.7" font-size="22" font-weight="700" fill="#6C4CE0" text-anchor="middle" data-maxw="146.5">{{用什麼1}}</text>
+</g>
+<g>
+<rect x="777.5" y="477.8" width="162.5" height="32" rx="16" fill="none" stroke="#6C4CE0" stroke-width="2.5"/>
+<text class="t" x="858.8" y="501.7" font-size="22" font-weight="700" fill="#6C4CE0" text-anchor="middle" data-maxw="146.5">{{用什麼2}}</text>
+</g>
+<!-- A【怎麼評】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="515.4" width="162.5" height="32" rx="16" fill="#F2C14E"/>
+<text class="t" x="688.3" y="539.3" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="146.5">{{怎麼評1}}</text>
+</g>
+<g>
+<rect x="777.5" y="515.4" width="162.5" height="32" rx="16" fill="#F2C14E"/>
+<text class="t" x="858.8" y="539.3" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="146.5">{{怎麼評2}}</text>
+</g>
+<!-- ━━ Problem B 區塊｜y=572.2 高 182.9｜欄 1–12｜題目色 #E07A1F 只用在本區塊 ━━ -->
+<rect x="71.4" y="572.2" width="1047.2" height="182.9" rx="8" fill="#F7F4EC" stroke="#E07A1F" stroke-width="2.5"/>
+<path d="M95.4,582.2 H120.4 L131.4,593.2 V618.2 A8,8 0 0 1 123.4,626.2 H95.4 A8,8 0 0 1 87.4,618.2 V590.2 A8,8 0 0 1 95.4,582.2 Z" fill="#E07A1F"/>
+<text class="t" x="109.4" y="616.1" font-size="33" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="44">B</text>
+<rect x="143.4" y="588.2" width="88" height="32" rx="16" fill="none" stroke="#1B2433" stroke-width="2.5"/>
+<text class="t" x="187.4" y="612.1" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="80">國際賽</text>
+<!-- B 題名｜x=243.4 top=582.2｜最大寬度 696.7px｜字級 33 行距 44｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="243.4" y="616.1" font-size="33" fill="#1B2433" font-weight="700" data-maxw="696.7"><tspan x="243.4" dy="0">{{B 題名}}</tspan></text>
+<!-- B 公司（靠右）｜x=1102.6 top=582.2｜最大寬度 138px｜字級 22 行距 44｜每行約 6 全形字 / 11 半形｜最多 1 行（共約 6 全形字） -->
+<text class="t" x="1102.6" y="612.1" font-size="22" fill="#5B6577" text-anchor="end" data-maxw="138"><tspan x="1102.6" dy="0">{{公司}}</tspan></text>
+<!-- 素材槽位 assets/meta_B.png｜x=990.6 y=632.2 112×112 -->
+<rect x="990.6" y="632.2" width="112" height="112" rx="8" fill="none" stroke="#D9D3C3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="m" x="1046.6" y="694" font-size="16" fill="#5B6577" text-anchor="middle" data-maxw="96">meta_B.png</text>
+<image href="assets/meta_B.png" x="990.6" y="632.2" width="112" height="112" preserveAspectRatio="xMidYMid meet"/>
+<text class="t" x="93.4" y="658.9" font-size="22" font-weight="700" fill="#E07A1F" text-anchor="middle" data-maxw="22">1</text>
+<!-- B 第 1 句（1 行）｜x=113.4 top=632.2｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="658.9" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{B 第1句}}</tspan></text>
+<text class="t" x="93.4" y="696.6" font-size="22" font-weight="700" fill="#E07A1F" text-anchor="middle" data-maxw="22">2</text>
+<!-- B 第 2 句（1 行）｜x=113.4 top=669.8｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="696.6" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{B 第2句}}</tspan></text>
+<text class="t" x="93.4" y="734.2" font-size="22" font-weight="700" fill="#E07A1F" text-anchor="middle" data-maxw="22">3</text>
+<!-- B 第 3 句（1 行）｜x=113.4 top=707.5｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="734.2" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{B 第3句}}</tspan></text>
+<!-- B【做什麼】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="635" width="162.5" height="32" rx="16" fill="#E07A1F"/>
+<text class="t" x="688.3" y="658.9" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="146.5">{{做什麼1}}</text>
+</g>
+<g>
+<rect x="777.5" y="635" width="162.5" height="32" rx="16" fill="#E07A1F"/>
+<text class="t" x="858.8" y="658.9" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="146.5">{{做什麼2}}</text>
+</g>
+<!-- B【用什麼】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="672.7" width="162.5" height="32" rx="16" fill="none" stroke="#E07A1F" stroke-width="2.5"/>
+<text class="t" x="688.3" y="696.6" font-size="22" font-weight="700" fill="#E07A1F" text-anchor="middle" data-maxw="146.5">{{用什麼1}}</text>
+</g>
+<g>
+<rect x="777.5" y="672.7" width="162.5" height="32" rx="16" fill="none" stroke="#E07A1F" stroke-width="2.5"/>
+<text class="t" x="858.8" y="696.6" font-size="22" font-weight="700" fill="#E07A1F" text-anchor="middle" data-maxw="146.5">{{用什麼2}}</text>
+</g>
+<!-- B【怎麼評】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="710.3" width="162.5" height="32" rx="16" fill="#F2C14E"/>
+<text class="t" x="688.3" y="734.2" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="146.5">{{怎麼評1}}</text>
+</g>
+<g>
+<rect x="777.5" y="710.3" width="162.5" height="32" rx="16" fill="#F2C14E"/>
+<text class="t" x="858.8" y="734.2" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="146.5">{{怎麼評2}}</text>
+</g>
+<!-- ━━ Problem C 區塊｜y=767.1 高 182.9｜欄 1–12｜題目色 #1F9E89 只用在本區塊 ━━ -->
+<rect x="71.4" y="767.1" width="1047.2" height="182.9" rx="8" fill="#F7F4EC" stroke="#1F9E89" stroke-width="2.5"/>
+<path d="M95.4,777.1 H120.4 L131.4,788.1 V813.1 A8,8 0 0 1 123.4,821.1 H95.4 A8,8 0 0 1 87.4,813.1 V785.1 A8,8 0 0 1 95.4,777.1 Z" fill="#1F9E89"/>
+<text class="t" x="109.4" y="811" font-size="33" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="44">C</text>
+<rect x="143.4" y="783.1" width="88" height="32" rx="16" fill="none" stroke="#1B2433" stroke-width="2.5"/>
+<text class="t" x="187.4" y="807" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="80">國際賽</text>
+<!-- C 題名｜x=243.4 top=777.1｜最大寬度 696.7px｜字級 33 行距 44｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="243.4" y="811" font-size="33" fill="#1B2433" font-weight="700" data-maxw="696.7"><tspan x="243.4" dy="0">{{C 題名}}</tspan></text>
+<!-- C 公司（靠右）｜x=1102.6 top=777.1｜最大寬度 138px｜字級 22 行距 44｜每行約 6 全形字 / 11 半形｜最多 1 行（共約 6 全形字） -->
+<text class="t" x="1102.6" y="807" font-size="22" fill="#5B6577" text-anchor="end" data-maxw="138"><tspan x="1102.6" dy="0">{{公司}}</tspan></text>
+<!-- 素材槽位 assets/meta_C.png｜x=990.6 y=827.1 112×112 -->
+<rect x="990.6" y="827.1" width="112" height="112" rx="8" fill="none" stroke="#D9D3C3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="m" x="1046.6" y="888.9" font-size="16" fill="#5B6577" text-anchor="middle" data-maxw="96">meta_C.png</text>
+<image href="assets/meta_C.png" x="990.6" y="827.1" width="112" height="112" preserveAspectRatio="xMidYMid meet"/>
+<text class="t" x="93.4" y="853.8" font-size="22" font-weight="700" fill="#1F9E89" text-anchor="middle" data-maxw="22">1</text>
+<!-- C 第 1 句（1 行）｜x=113.4 top=827.1｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="853.8" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{C 第1句}}</tspan></text>
+<text class="t" x="93.4" y="891.5" font-size="22" font-weight="700" fill="#1F9E89" text-anchor="middle" data-maxw="22">2</text>
+<!-- C 第 2 句（1 行）｜x=113.4 top=864.7｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="891.5" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{C 第2句}}</tspan></text>
+<text class="t" x="93.4" y="929.1" font-size="22" font-weight="700" fill="#1F9E89" text-anchor="middle" data-maxw="22">3</text>
+<!-- C 第 3 句（1 行）｜x=113.4 top=902.4｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="929.1" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{C 第3句}}</tspan></text>
+<!-- C【做什麼】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="829.9" width="162.5" height="32" rx="16" fill="#1F9E89"/>
+<text class="t" x="688.3" y="853.8" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="146.5">{{做什麼1}}</text>
+</g>
+<g>
+<rect x="777.5" y="829.9" width="162.5" height="32" rx="16" fill="#1F9E89"/>
+<text class="t" x="858.8" y="853.8" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="146.5">{{做什麼2}}</text>
+</g>
+<!-- C【用什麼】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="867.6" width="162.5" height="32" rx="16" fill="none" stroke="#1F9E89" stroke-width="2.5"/>
+<text class="t" x="688.3" y="891.5" font-size="22" font-weight="700" fill="#1F9E89" text-anchor="middle" data-maxw="146.5">{{用什麼1}}</text>
+</g>
+<g>
+<rect x="777.5" y="867.6" width="162.5" height="32" rx="16" fill="none" stroke="#1F9E89" stroke-width="2.5"/>
+<text class="t" x="858.8" y="891.5" font-size="22" font-weight="700" fill="#1F9E89" text-anchor="middle" data-maxw="146.5">{{用什麼2}}</text>
+</g>
+<!-- C【怎麼評】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="905.2" width="162.5" height="32" rx="16" fill="#F2C14E"/>
+<text class="t" x="688.3" y="929.1" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="146.5">{{怎麼評1}}</text>
+</g>
+<g>
+<rect x="777.5" y="905.2" width="162.5" height="32" rx="16" fill="#F2C14E"/>
+<text class="t" x="858.8" y="929.1" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="146.5">{{怎麼評2}}</text>
+</g>
+<!-- ━━ Problem D 區塊｜y=962 高 182.9｜欄 1–12｜題目色 #D6336C 只用在本區塊 ━━ -->
+<rect x="71.4" y="962" width="1047.2" height="182.9" rx="8" fill="#F7F4EC" stroke="#D6336C" stroke-width="2.5"/>
+<path d="M95.4,972 H120.4 L131.4,983 V1008 A8,8 0 0 1 123.4,1016 H95.4 A8,8 0 0 1 87.4,1008 V980 A8,8 0 0 1 95.4,972 Z" fill="#D6336C"/>
+<text class="t" x="109.4" y="1005.9" font-size="33" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="44">D</text>
+<rect x="143.4" y="978" width="88" height="32" rx="16" fill="none" stroke="#1B2433" stroke-width="2.5"/>
+<text class="t" x="187.4" y="1001.9" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="80">推廣題</text>
+<!-- D 題名｜x=243.4 top=972｜最大寬度 696.7px｜字級 33 行距 44｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="243.4" y="1005.9" font-size="33" fill="#1B2433" font-weight="700" data-maxw="696.7"><tspan x="243.4" dy="0">{{D 題名}}</tspan></text>
+<!-- D 公司（靠右）｜x=1102.6 top=972｜最大寬度 138px｜字級 22 行距 44｜每行約 6 全形字 / 11 半形｜最多 1 行（共約 6 全形字） -->
+<text class="t" x="1102.6" y="1001.9" font-size="22" fill="#5B6577" text-anchor="end" data-maxw="138"><tspan x="1102.6" dy="0">{{公司}}</tspan></text>
+<!-- 素材槽位 assets/meta_D.png｜x=990.6 y=1022 112×112 -->
+<rect x="990.6" y="1022" width="112" height="112" rx="8" fill="none" stroke="#D9D3C3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="m" x="1046.6" y="1083.8" font-size="16" fill="#5B6577" text-anchor="middle" data-maxw="96">meta_D.png</text>
+<image href="assets/meta_D.png" x="990.6" y="1022" width="112" height="112" preserveAspectRatio="xMidYMid meet"/>
+<text class="t" x="93.4" y="1048.7" font-size="22" font-weight="700" fill="#D6336C" text-anchor="middle" data-maxw="22">1</text>
+<!-- D 第 1 句（1 行）｜x=113.4 top=1022｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="1048.7" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{D 第1句}}</tspan></text>
+<text class="t" x="93.4" y="1086.4" font-size="22" font-weight="700" fill="#D6336C" text-anchor="middle" data-maxw="22">2</text>
+<!-- D 第 2 句（1 行）｜x=113.4 top=1059.6｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="1086.4" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{D 第2句}}</tspan></text>
+<text class="t" x="93.4" y="1124" font-size="22" font-weight="700" fill="#D6336C" text-anchor="middle" data-maxw="22">3</text>
+<!-- D 第 3 句（1 行）｜x=113.4 top=1097.3｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="1124" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{D 第3句}}</tspan></text>
+<!-- D【做什麼】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="1024.8" width="162.5" height="32" rx="16" fill="#D6336C"/>
+<text class="t" x="688.3" y="1048.7" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="146.5">{{做什麼1}}</text>
+</g>
+<g>
+<rect x="777.5" y="1024.8" width="162.5" height="32" rx="16" fill="#D6336C"/>
+<text class="t" x="858.8" y="1048.7" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="146.5">{{做什麼2}}</text>
+</g>
+<!-- D【用什麼】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="1062.5" width="162.5" height="32" rx="16" fill="none" stroke="#D6336C" stroke-width="2.5"/>
+<text class="t" x="688.3" y="1086.4" font-size="22" font-weight="700" fill="#D6336C" text-anchor="middle" data-maxw="146.5">{{用什麼1}}</text>
+</g>
+<g>
+<rect x="777.5" y="1062.5" width="162.5" height="32" rx="16" fill="none" stroke="#D6336C" stroke-width="2.5"/>
+<text class="t" x="858.8" y="1086.4" font-size="22" font-weight="700" fill="#D6336C" text-anchor="middle" data-maxw="146.5">{{用什麼2}}</text>
+</g>
+<!-- D【怎麼評】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="1100.1" width="162.5" height="32" rx="16" fill="#F2C14E"/>
+<text class="t" x="688.3" y="1124" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="146.5">{{怎麼評1}}</text>
+</g>
+<g>
+<rect x="777.5" y="1100.1" width="162.5" height="32" rx="16" fill="#F2C14E"/>
+<text class="t" x="858.8" y="1124" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="146.5">{{怎麼評2}}</text>
+</g>
+<!-- ━━ Problem E 區塊｜y=1156.9 高 182.9｜欄 1–12｜題目色 #2F7DD1 只用在本區塊 ━━ -->
+<rect x="71.4" y="1156.9" width="1047.2" height="182.9" rx="8" fill="#F7F4EC" stroke="#2F7DD1" stroke-width="2.5"/>
+<path d="M95.4,1166.9 H120.4 L131.4,1177.9 V1202.9 A8,8 0 0 1 123.4,1210.9 H95.4 A8,8 0 0 1 87.4,1202.9 V1174.9 A8,8 0 0 1 95.4,1166.9 Z" fill="#2F7DD1"/>
+<text class="t" x="109.4" y="1200.8" font-size="33" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="44">E</text>
+<rect x="143.4" y="1172.9" width="88" height="32" rx="16" fill="none" stroke="#1B2433" stroke-width="2.5"/>
+<text class="t" x="187.4" y="1196.8" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="80">推廣題</text>
+<!-- E 題名｜x=243.4 top=1166.9｜最大寬度 696.7px｜字級 33 行距 44｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="243.4" y="1200.8" font-size="33" fill="#1B2433" font-weight="700" data-maxw="696.7"><tspan x="243.4" dy="0">{{E 題名}}</tspan></text>
+<!-- E 公司（靠右）｜x=1102.6 top=1166.9｜最大寬度 138px｜字級 22 行距 44｜每行約 6 全形字 / 11 半形｜最多 1 行（共約 6 全形字） -->
+<text class="t" x="1102.6" y="1196.8" font-size="22" fill="#5B6577" text-anchor="end" data-maxw="138"><tspan x="1102.6" dy="0">{{公司}}</tspan></text>
+<!-- 素材槽位 assets/meta_E.png｜x=990.6 y=1216.9 112×112 -->
+<rect x="990.6" y="1216.9" width="112" height="112" rx="8" fill="none" stroke="#D9D3C3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="m" x="1046.6" y="1278.7" font-size="16" fill="#5B6577" text-anchor="middle" data-maxw="96">meta_E.png</text>
+<image href="assets/meta_E.png" x="990.6" y="1216.9" width="112" height="112" preserveAspectRatio="xMidYMid meet"/>
+<text class="t" x="93.4" y="1243.6" font-size="22" font-weight="700" fill="#2F7DD1" text-anchor="middle" data-maxw="22">1</text>
+<!-- E 第 1 句（1 行）｜x=113.4 top=1216.9｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="1243.6" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{E 第1句}}</tspan></text>
+<text class="t" x="93.4" y="1281.3" font-size="22" font-weight="700" fill="#2F7DD1" text-anchor="middle" data-maxw="22">2</text>
+<!-- E 第 2 句（1 行）｜x=113.4 top=1254.5｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="1281.3" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{E 第2句}}</tspan></text>
+<text class="t" x="93.4" y="1318.9" font-size="22" font-weight="700" fill="#2F7DD1" text-anchor="middle" data-maxw="22">3</text>
+<!-- E 第 3 句（1 行）｜x=113.4 top=1292.2｜最大寬度 469.6px｜字級 22 行距 37.6｜每行約 21 全形字 / 38 半形｜最多 1 行（共約 21 全形字） -->
+<text class="t" x="113.4" y="1318.9" font-size="22" fill="#1B2433" data-maxw="469.6"><tspan x="113.4" dy="0">{{E 第3句}}</tspan></text>
+<!-- E【做什麼】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="1219.7" width="162.5" height="32" rx="16" fill="#2F7DD1"/>
+<text class="t" x="688.3" y="1243.6" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="146.5">{{做什麼1}}</text>
+</g>
+<g>
+<rect x="777.5" y="1219.7" width="162.5" height="32" rx="16" fill="#2F7DD1"/>
+<text class="t" x="858.8" y="1243.6" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="146.5">{{做什麼2}}</text>
+</g>
+<!-- E【用什麼】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="1257.4" width="162.5" height="32" rx="16" fill="none" stroke="#2F7DD1" stroke-width="2.5"/>
+<text class="t" x="688.3" y="1281.3" font-size="22" font-weight="700" fill="#2F7DD1" text-anchor="middle" data-maxw="146.5">{{用什麼1}}</text>
+</g>
+<g>
+<rect x="777.5" y="1257.4" width="162.5" height="32" rx="16" fill="none" stroke="#2F7DD1" stroke-width="2.5"/>
+<text class="t" x="858.8" y="1281.3" font-size="22" font-weight="700" fill="#2F7DD1" text-anchor="middle" data-maxw="146.5">{{用什麼2}}</text>
+</g>
+<!-- E【怎麼評】兩個膠囊｜列範圍 x=607–940.1（欄 7–10，333.1px）｜膠囊寬 = 文字寬 + 24｜兩顆合計文字約 ≤ 12 全形字 -->
+<g>
+<rect x="607" y="1295" width="162.5" height="32" rx="16" fill="#F2C14E"/>
+<text class="t" x="688.3" y="1318.9" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="146.5">{{怎麼評1}}</text>
+</g>
+<g>
+<rect x="777.5" y="1295" width="162.5" height="32" rx="16" fill="#F2C14E"/>
+<text class="t" x="858.8" y="1318.9" font-size="22" font-weight="700" fill="#1B2433" text-anchor="middle" data-maxw="146.5">{{怎麼評2}}</text>
+</g>
+<!-- ━━ 底部帶（1356 → 1581）：左上小標＋時間軸、中間對話框、右下 gate_point ━━ -->
+<text class="t" x="71.4" y="1392.6" font-size="33" fill="#1B2433" font-weight="700" data-maxw="422.3"><tspan x="71.4" dy="0">競賽時程</tspan></text>
+<!-- 對話框｜x=517.7 y=1356 333.1×92｜直角尖朝右指向閘閘｜名牌色條：總覽海報不屬單一題，暫用夜墨藍（題目色只能用在各自區塊） -->
+<clipPath id="bubbleClip"><path d="M525.7,1356 H842.8 A8,8 0 0 1 850.8,1364 V1376 L866.8,1376 L850.8,1396 V1440 A8,8 0 0 1 842.8,1448 H525.7 A8,8 0 0 1 517.7,1440 V1364 A8,8 0 0 1 525.7,1356 Z"/></clipPath>
+<path d="M525.7,1356 H842.8 A8,8 0 0 1 850.8,1364 V1376 L866.8,1376 L850.8,1396 V1440 A8,8 0 0 1 842.8,1448 H525.7 A8,8 0 0 1 517.7,1440 V1364 A8,8 0 0 1 525.7,1356 Z" fill="#F7F4EC"/>
+<rect x="517.7" y="1356" width="333.1" height="6" fill="#1B2433" clip-path="url(#bubbleClip)"/>
+<path d="M525.7,1356 H842.8 A8,8 0 0 1 850.8,1364 V1376 L866.8,1376 L850.8,1396 V1440 A8,8 0 0 1 842.8,1448 H525.7 A8,8 0 0 1 517.7,1440 V1364 A8,8 0 0 1 525.7,1356 Z" fill="none" stroke="#1B2433" stroke-width="2.5" stroke-linejoin="round"/>
+<!-- 閘閘對話｜x=531.7 top=1368｜最大寬度 305.1px｜字級 22 行距 33｜每行約 13 全形字 / 25 半形｜最多 2 行（共約 26 全形字） -->
+<text class="t" x="531.7" y="1392.4" font-size="22" fill="#1B2433" data-maxw="305.1"><tspan x="531.7" dy="0">{{對話·1}}</tspan><tspan x="531.7" dy="33">{{對話·2}}</tspan></text>
+<!-- 素材槽位 assets/gate_point.png｜x=874.8 y=1381 200×200 -->
+<rect x="874.8" y="1381" width="200" height="200" rx="8" fill="none" stroke="#D9D3C3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="m" x="974.8" y="1487.3" font-size="17.6" fill="#5B6577" text-anchor="middle" data-maxw="184">gate_point.png</text>
+<image href="assets/gate_point.png" x="874.8" y="1381" width="200" height="200" preserveAspectRatio="xMidYMid meet"/>
+<!-- 時間軸｜欄 1–9（x 71.4–850.8）｜5 個節點間距 155.9｜節點 i 的 x = 71.4 + i×155.9（i=0..4）｜日期在軸上方 1 行、名稱在軸下方最多 2 行，每行約 6 全形字 -->
+<line x1="71.4" y1="1500" x2="850.8" y2="1500" stroke="#1B2433" stroke-width="2.5"/>
+<path d="M71.4,1492 H82.6 L87.4,1496.8 V1508 H71.4 Z" fill="#1B2433"/>
+<!-- 節點 1 日期｜x=71.4 top=1456｜最大寬度 143.9px｜字級 22 行距 33｜每行約 6 全形字 / 11 半形｜最多 1 行（共約 6 全形字） -->
+<text class="t" x="71.4" y="1480.4" font-size="22" fill="#1B2433" font-weight="700" data-maxw="143.9"><tspan x="71.4" dy="0">{{日期1}}</tspan></text>
+<!-- 節點 1 名稱｜x=71.4 top=1514｜最大寬度 143.9px｜字級 22 行距 33｜每行約 6 全形字 / 11 半形｜最多 2 行（共約 12 全形字） -->
+<text class="t" x="71.4" y="1538.4" font-size="22" fill="#5B6577" data-maxw="143.9"><tspan x="71.4" dy="0">{{節點1}}</tspan><tspan x="71.4" dy="33"></tspan></text>
+<path d="M227.3,1492 H238.5 L243.3,1496.8 V1508 H227.3 Z" fill="#1B2433"/>
+<text class="t" x="227.3" y="1480.4" font-size="22" fill="#1B2433" font-weight="700" data-maxw="143.9"><tspan x="227.3" dy="0">{{日期2}}</tspan></text>
+<text class="t" x="227.3" y="1538.4" font-size="22" fill="#5B6577" data-maxw="143.9"><tspan x="227.3" dy="0">{{節點2}}</tspan><tspan x="227.3" dy="33"></tspan></text>
+<path d="M383.2,1492 H394.4 L399.2,1496.8 V1508 H383.2 Z" fill="#1B2433"/>
+<text class="t" x="383.2" y="1480.4" font-size="22" fill="#1B2433" font-weight="700" data-maxw="143.9"><tspan x="383.2" dy="0">{{日期3}}</tspan></text>
+<text class="t" x="383.2" y="1538.4" font-size="22" fill="#5B6577" data-maxw="143.9"><tspan x="383.2" dy="0">{{節點3}}</tspan><tspan x="383.2" dy="33"></tspan></text>
+<path d="M539,1492 H550.2 L555,1496.8 V1508 H539 Z" fill="#1B2433"/>
+<text class="t" x="539" y="1480.4" font-size="22" fill="#1B2433" font-weight="700" data-maxw="143.9"><tspan x="539" dy="0">{{日期4}}</tspan></text>
+<text class="t" x="539" y="1538.4" font-size="22" fill="#5B6577" data-maxw="143.9"><tspan x="539" dy="0">{{節點4}}</tspan><tspan x="539" dy="33"></tspan></text>
+<path d="M694.9,1492 H706.1 L710.9,1496.8 V1508 H694.9 Z" fill="#1B2433"/>
+<text class="t" x="694.9" y="1480.4" font-size="22" fill="#1B2433" font-weight="700" data-maxw="143.9"><tspan x="694.9" dy="0">{{日期5}}</tspan></text>
+<text class="t" x="694.9" y="1538.4" font-size="22" fill="#5B6577" data-maxw="143.9"><tspan x="694.9" dy="0">{{節點5}}</tspan><tspan x="694.9" dy="33"></tspan></text>
+<!-- footer｜x=71.4 baseline=1612.6｜字級 17.6（內文 0.8 倍）｜最大寬度 779.4px -->
+<text class="t" x="71.4" y="1612.6" font-size="17.6" fill="#5B6577" data-maxw="779.4">ICCAD 2026 CAD Contest · Problem A–E · 資料來源：官方題目說明</text>
+</svg>

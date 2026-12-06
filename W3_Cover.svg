@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<!-- W3 封面（由母版 M3 套用）｜原母版說明：M3 封面母版 1920×1080｜內文 30／小標 45／標題 67.5／主標 102／footer 24｜行距 = 字級 × 1.5 -->
+<!-- 格線：外邊距 64.8（短邊 6%）｜內容寬 1790.4｜12 欄，欄寬 127.20，欄間距 24｜第 i 欄起點 x = 64.8 + (i−1)×151.20 -->
+<style>
+.t{font-family:"Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;}
+.m{font-family:"JetBrains Mono", "Consolas", monospace;}
+</style>
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#D9D3C3"/></pattern></defs>
+<rect width="1920" height="1080" fill="#F7F4EC"/>
+<rect width="1920" height="1080" fill="url(#dots)"/>
+<g id="guides" display="none" fill="none" stroke="#5B6577" stroke-width="1.5" stroke-dasharray="6 4">
+<rect x="64.8" y="64.8" width="1790.4" height="950.4"/>
+<rect x="64.8" y="64.8" width="127.20" height="950.4"/>
+<rect x="216" y="64.8" width="127.20" height="950.4"/>
+<rect x="367.2" y="64.8" width="127.20" height="950.4"/>
+<rect x="518.4" y="64.8" width="127.20" height="950.4"/>
+<rect x="669.6" y="64.8" width="127.20" height="950.4"/>
+<rect x="820.8" y="64.8" width="127.20" height="950.4"/>
+<rect x="972" y="64.8" width="127.20" height="950.4"/>
+<rect x="1123.2" y="64.8" width="127.20" height="950.4"/>
+<rect x="1274.4" y="64.8" width="127.20" height="950.4"/>
+<rect x="1425.6" y="64.8" width="127.20" height="950.4"/>
+<rect x="1576.8" y="64.8" width="127.20" height="950.4"/>
+<rect x="1728" y="64.8" width="127.20" height="950.4"/>
+</g>
+<!-- ━━ 左：hero 主視覺（欄 1–7，16:9；畫中已有閘閘，本作品不再放 gate_*）━━ -->
+<!-- 素材槽位 assets/hero.png｜x=64.8 y=225.1 1034.4×581.9 -->
+<rect x="64.8" y="225.1" width="1034.4" height="581.9" rx="8" fill="none" stroke="#D9D3C3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="m" x="582" y="524.6" font-size="24" fill="#5B6577" text-anchor="middle" data-maxw="1018.4">hero.png</text>
+<image href="assets/hero.png" x="64.8" y="225.1" width="1034.4" height="581.9" preserveAspectRatio="xMidYMid meet"/>
+<!-- ━━ 右：文字欄（欄 8–12）━━ -->
+<!-- 主標｜x=1123.2 top=116.4｜最大寬度 732px｜字級 102 行距 153｜每行約 7 全形字 / 13 半形｜最多 1 行（共約 7 全形字） -->
+<text class="t" x="1123.2" y="229.6" font-size="102" fill="#1B2433" font-weight="700" data-maxw="732"><tspan x="1123.2" dy="0">EDA × AI</tspan></text>
+<!-- 副標（小標字級）｜x=1123.2 top=277.4｜最大寬度 732px｜字級 45 行距 67.5｜每行約 16 全形字 / 29 半形｜最多 2 行（共約 32 全形字） -->
+<text class="t" x="1123.2" y="327.3" font-size="45" fill="#1B2433" data-maxw="732"><tspan x="1123.2" dy="0">ICCAD 2026 CAD Contest</tspan><tspan x="1123.2" dy="67.5">題目導讀</tspan></text>
+<!-- 小字（內文字級，石板灰）｜x=1123.2 top=424.4｜最大寬度 732px｜字級 30 行距 45｜每行約 24 全形字 / 44 半形｜最多 3 行（共約 72 全形字） -->
+<text class="t" x="1123.2" y="457.7" font-size="30" fill="#5B6577" data-maxw="732"><tspan x="1123.2" dy="0">Problem A–E｜LLM Agent・Log 分群・</tspan><tspan x="1123.2" dy="45">SoC Floorplan・Useful Skew・Global Route</tspan></text>
+<!-- 五個題目色膠囊（直向）｜各用題目色實心底、白字｜寬度固定 = 欄 8–10 -->
+<!-- A 題目色膠囊｜x=1123.2 y=595.4 429.6×54｜文字最多約 12 全形字；寬度固定，文字置中 -->
+<rect x="1123.2" y="595.4" width="429.6" height="54" rx="27" fill="#6C4CE0"/>
+<text class="t" x="1338" y="633.2" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="421.6">A LLM × Netlist</text>
+<!-- B 題目色膠囊｜x=1123.2 y=663.4 429.6×54｜文字最多約 12 全形字；寬度固定，文字置中 -->
+<rect x="1123.2" y="663.4" width="429.6" height="54" rx="27" fill="#E07A1F"/>
+<text class="t" x="1338" y="701.2" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="421.6">B Failure Bucketing</text>
+<!-- C 題目色膠囊｜x=1123.2 y=731.4 429.6×54｜文字最多約 12 全形字；寬度固定，文字置中 -->
+<rect x="1123.2" y="731.4" width="429.6" height="54" rx="27" fill="#1F9E89"/>
+<text class="t" x="1338" y="769.2" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="421.6">C FloorSet</text>
+<!-- D 題目色膠囊｜x=1123.2 y=799.4 429.6×54｜文字最多約 12 全形字；寬度固定，文字置中 -->
+<rect x="1123.2" y="799.4" width="429.6" height="54" rx="27" fill="#D6336C"/>
+<text class="t" x="1338" y="837.2" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="421.6">D Useful Skew</text>
+<!-- E 題目色膠囊｜x=1123.2 y=867.4 429.6×54｜文字最多約 12 全形字；寬度固定，文字置中 -->
+<rect x="1123.2" y="867.4" width="429.6" height="54" rx="27" fill="#2F7DD1"/>
+<text class="t" x="1338" y="905.2" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-maxw="421.6">E Early Floorplan</text>
+<!-- footer｜x=64.8 baseline=1015.2｜字級 24（內文 0.8 倍）｜最大寬度 1790.4px -->
+<text class="t" x="64.8" y="1015.2" font-size="24" fill="#5B6577" data-maxw="1790.4">ICCAD 2026 CAD Contest · Problem A–E · 資料來源：官方題目說明</text>
+</svg>
